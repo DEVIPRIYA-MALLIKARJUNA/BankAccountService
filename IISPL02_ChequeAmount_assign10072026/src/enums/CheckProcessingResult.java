@@ -1,0 +1,12 @@
+package enums;
+
+public enum CheckProcessingResult {
+	    CHEQUE_ELIGIBLE_FOR_PROCESSING,
+	    INSUFFICIENT_BALANCE,
+	    ACCOUNT_INACTIVE,
+	     INVALID_CHEQUE_AMOUNT,
+	     INVALID_CHEQUE_NUMBER,
+	     INVALID_ACCOUNT_NUMBER
+	}
+
+
